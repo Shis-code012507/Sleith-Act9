@@ -1,0 +1,47 @@
+Logs:
+Hostname: Sleith
+IP Address: 10.05.15.05
+
+User Activity Logs:
+help
+ip a
+ip rout
+ip route
+hostname -l
+hostname -I
+ping https://www.sinrevilo.com
+ping https://www.xeno-byte.moc
+traceroute https://www.sinrevilo.com
+traceroute https://www.xeno-byte.moc
+curl https://www.xeno-byte.moc
+netstat -tulnp
+nslookup www.sinrevilo.moc
+nslookup www.sinrevilo.moc
+dig sinrevillo.moc
+dig www.sinrevilo.moc
+dig sinrevillo.moc
+dig sinrevilo.moc
+nmap sinrevilo.moc
+nmap www.sinrevilo.moc
+www.xeno-byte.moc
+nmap www.xeno-byte.moc
+nmap -sV 89.562.167.1
+nmap -A 89.562.167.1
+tcpdump -i Ethernet
+arp-scan--localnet
+arp-scan --localnet
+sudo arp-scan -localnet
+sudo arp-scan --localnet
+curl www.sinrevilo.com
+curl www.sinrevilo.moc
+curl sinrevilo.moc
+ls
+cat activity_log.txt
+cat activity_real.txt
+activity_10_log.txt
+cat activity_10_log.txt
+wget
+wget activity_log.txt
+wget activity_real.txt
+wgrt activity_10_log.txt
+wget activity_10_log.txt
